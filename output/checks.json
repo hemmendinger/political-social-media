@@ -2,18 +2,18 @@
   "ok": true,
   "hard": [],
   "soft": [
-    "present_count_drift:present=39181,api_statuses_count=36554,diff=2627",
-    "single_source_recent_posts:57 (e.g. 117764851076599104, 117768762071386597, 117769559060346854, 117774056736029949, 117774058079764319, 117774762274554751, 117774791707247913, 117774979047142021, 117776272200977154, 117776278632410456)",
+    "present_count_drift:present=39188,api_statuses_count=36554,diff=2634",
+    "single_source_recent_posts:63 (e.g. 117764851076599104, 117768762071386597, 117769559060346854, 117774056736029949, 117774058079764319, 117774762274554751, 117774791707247913, 117774979047142021, 117776272200977154, 117776278632410456)",
     "spike_days:2026-10-22(113), 2026-10-30(102), 2026-10-31(116), 2026-11-02(140), 2026-11-03(190), 2026-12-06(45)"
   ],
   "stats": {
     "present_vs_api_statuses_count": {
-      "present": 39181,
+      "present": 39188,
       "api_statuses_count": 36554,
-      "diff": 2627
+      "diff": 2634
     },
     "single_source_recent_posts": {
-      "count": 57,
+      "count": 63,
       "sample_ids": [
         "117764851076599104",
         "117768762071386597",
@@ -27,7 +27,7 @@
         "117776278632410456"
       ]
     },
-    "newest_created_at_utc": "2026-12-20T18:21:16Z",
+    "newest_created_at_utc": "2026-12-20T21:58:39Z",
     "spike_days": [
       {
         "et_date": "2026-10-22",
@@ -76,18 +76,18 @@
       ]
     },
     "by_status": {
-      "present": 39181,
+      "present": 39188,
       "deleted": 103
     },
     "by_kind": {
-      "original": 31390,
+      "original": 31397,
       "reblog": 5669,
       "quote": 2225
     },
     "by_source_combination": {
       "cnn,trumpstruth": 32855,
       "cnn": 5502,
-      "trumpstruth": 907,
+      "trumpstruth": 914,
       "api,cnn,trumpstruth": 20
     },
     "deletions": 103,
@@ -152,6 +152,6 @@
       "2026-11",
       "2026-12"
     ],
-    "posts": 39284
+    "posts": 39291
   }
 }
