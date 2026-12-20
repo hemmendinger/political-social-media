@@ -2,117 +2,116 @@
   "window": {
     "posts_by_day": [
       {
-        "et_date": "2026-11-10",
-        "original": 9,
+        "et_date": "2026-12-14",
+        "original": 1,
         "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 1,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-15",
+        "original": 0,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 0,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-16",
+        "original": 10,
+        "quote": 3,
+        "reblog": 0,
+        "reply": 0,
+        "total": 13,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-17",
+        "original": 6,
+        "quote": 3,
         "reblog": 0,
         "reply": 0,
         "total": 9,
         "deleted": 0
       },
       {
-        "et_date": "2026-11-11",
-        "original": 5,
-        "quote": 0,
+        "et_date": "2026-12-18",
+        "original": 9,
+        "quote": 1,
         "reblog": 0,
         "reply": 0,
-        "total": 5,
+        "total": 10,
         "deleted": 0
       },
       {
-        "et_date": "2026-11-12",
-        "original": 12,
-        "quote": 0,
+        "et_date": "2026-12-19",
+        "original": 11,
+        "quote": 1,
         "reblog": 0,
         "reply": 0,
         "total": 12,
         "deleted": 0
       },
       {
-        "et_date": "2026-11-13",
-        "original": 4,
+        "et_date": "2026-12-20",
+        "original": 1,
         "quote": 0,
         "reblog": 0,
         "reply": 0,
-        "total": 4,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-11-14",
-        "original": 10,
-        "quote": 7,
-        "reblog": 0,
-        "reply": 0,
-        "total": 17,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-11-15",
-        "original": 11,
-        "quote": 3,
-        "reblog": 0,
-        "reply": 0,
-        "total": 14,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-11-16",
-        "original": 6,
-        "quote": 2,
-        "reblog": 0,
-        "reply": 0,
-        "total": 8,
+        "total": 1,
         "deleted": 0
       }
     ],
     "hour_histogram": [
+      1,
       0,
-      2,
+      0,
       0,
       0,
       0,
       1,
-      4,
-      3,
-      6,
-      5,
+      12,
+      1,
+      0,
       2,
-      5,
-      6,
       2,
+      1,
       8,
       0,
-      1,
+      7,
+      0,
       4,
-      3,
-      6,
-      8,
-      3,
+      7,
+      0,
+      0,
+      0,
       0,
       0
     ],
     "overnight_share": {
-      "overnight": 3,
-      "total": 69,
-      "share": 0.043478260869565216
+      "overnight": 1,
+      "total": 46,
+      "share": 0.021739130434782608
     },
     "bursts": [
       {
-        "start_et": "2026-11-14T14:27:12-05:00",
-        "end_et": "2026-11-14T14:35:21-05:00",
-        "count": 7,
-        "kinds": {
-          "original": 1,
-          "quote": 6
-        }
-      },
-      {
-        "start_et": "2026-11-15T20:51:36-05:00",
-        "end_et": "2026-11-15T20:58:50-05:00",
+        "start_et": "2026-12-17T07:12:17-05:00",
+        "end_et": "2026-12-17T07:15:02-05:00",
         "count": 6,
         "kinds": {
           "original": 3,
           "quote": 3
+        }
+      },
+      {
+        "start_et": "2026-12-18T07:09:47-05:00",
+        "end_et": "2026-12-18T07:10:20-05:00",
+        "count": 5,
+        "kinds": {
+          "original": 5
         }
       }
     ],
@@ -120,51 +119,19 @@
     "top_reblogged_accounts": [],
     "link_domains": [],
     "media_mix": {
-      "no_media": 38,
-      "image_only": 25,
-      "video_only": 6,
+      "no_media": 20,
+      "image_only": 26,
+      "video_only": 0,
       "mixed": 0,
       "media_items_by_type": {
-        "image": 50,
-        "video": 6
+        "image": 31
       }
     },
-    "engagement_stats": {
-      "original": {
-        "n": 57,
-        "favourites": {
-          "median": 19377,
-          "p90": 30777
-        },
-        "reblogs": {
-          "median": 5127,
-          "p90": 7831
-        },
-        "replies": {
-          "median": 1906,
-          "p90": 3585
-        }
-      },
-      "quote": {
-        "n": 12,
-        "favourites": {
-          "median": 8916,
-          "p90": 20013
-        },
-        "reblogs": {
-          "median": 2100,
-          "p90": 5767
-        },
-        "replies": {
-          "median": 375,
-          "p90": 3118
-        }
-      }
-    },
+    "engagement_stats": {},
     "longest_silence": {
-      "gap_min": 971.6666666666666,
-      "from_et": "2026-11-11T13:38:43-05:00",
-      "to_et": "2026-11-12T05:50:23-05:00"
+      "gap_min": 3125.5,
+      "from_et": "2026-12-14T06:11:33-05:00",
+      "to_et": "2026-12-16T10:17:03-05:00"
     },
     "edits": {
       "count": 0,
@@ -173,312 +140,6 @@
   },
   "trailing": {
     "posts_by_day": [
-      {
-        "et_date": "2026-09-15",
-        "original": 8,
-        "quote": 0,
-        "reblog": 0,
-        "reply": 0,
-        "total": 8,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-09-16",
-        "original": 8,
-        "quote": 2,
-        "reblog": 1,
-        "reply": 0,
-        "total": 11,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-09-17",
-        "original": 20,
-        "quote": 0,
-        "reblog": 0,
-        "reply": 0,
-        "total": 20,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-09-18",
-        "original": 25,
-        "quote": 0,
-        "reblog": 1,
-        "reply": 0,
-        "total": 26,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-09-19",
-        "original": 5,
-        "quote": 0,
-        "reblog": 0,
-        "reply": 0,
-        "total": 5,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-09-20",
-        "original": 11,
-        "quote": 0,
-        "reblog": 0,
-        "reply": 0,
-        "total": 11,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-09-21",
-        "original": 18,
-        "quote": 0,
-        "reblog": 1,
-        "reply": 0,
-        "total": 19,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-09-22",
-        "original": 4,
-        "quote": 0,
-        "reblog": 0,
-        "reply": 0,
-        "total": 4,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-09-23",
-        "original": 12,
-        "quote": 0,
-        "reblog": 0,
-        "reply": 0,
-        "total": 12,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-09-24",
-        "original": 19,
-        "quote": 1,
-        "reblog": 5,
-        "reply": 0,
-        "total": 25,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-09-25",
-        "original": 26,
-        "quote": 1,
-        "reblog": 3,
-        "reply": 0,
-        "total": 30,
-        "deleted": 1
-      },
-      {
-        "et_date": "2026-09-26",
-        "original": 59,
-        "quote": 0,
-        "reblog": 1,
-        "reply": 0,
-        "total": 60,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-09-27",
-        "original": 24,
-        "quote": 0,
-        "reblog": 1,
-        "reply": 0,
-        "total": 25,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-09-28",
-        "original": 20,
-        "quote": 0,
-        "reblog": 0,
-        "reply": 0,
-        "total": 20,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-09-29",
-        "original": 6,
-        "quote": 0,
-        "reblog": 0,
-        "reply": 0,
-        "total": 6,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-09-30",
-        "original": 27,
-        "quote": 1,
-        "reblog": 4,
-        "reply": 0,
-        "total": 32,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-01",
-        "original": 16,
-        "quote": 1,
-        "reblog": 1,
-        "reply": 0,
-        "total": 18,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-02",
-        "original": 20,
-        "quote": 5,
-        "reblog": 0,
-        "reply": 0,
-        "total": 25,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-03",
-        "original": 19,
-        "quote": 5,
-        "reblog": 0,
-        "reply": 0,
-        "total": 24,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-04",
-        "original": 35,
-        "quote": 2,
-        "reblog": 0,
-        "reply": 0,
-        "total": 37,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-05",
-        "original": 12,
-        "quote": 2,
-        "reblog": 0,
-        "reply": 0,
-        "total": 14,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-06",
-        "original": 8,
-        "quote": 0,
-        "reblog": 0,
-        "reply": 0,
-        "total": 8,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-07",
-        "original": 13,
-        "quote": 2,
-        "reblog": 0,
-        "reply": 0,
-        "total": 15,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-08",
-        "original": 11,
-        "quote": 0,
-        "reblog": 0,
-        "reply": 0,
-        "total": 11,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-09",
-        "original": 6,
-        "quote": 0,
-        "reblog": 2,
-        "reply": 0,
-        "total": 8,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-10",
-        "original": 22,
-        "quote": 3,
-        "reblog": 0,
-        "reply": 0,
-        "total": 25,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-11",
-        "original": 13,
-        "quote": 4,
-        "reblog": 0,
-        "reply": 0,
-        "total": 17,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-12",
-        "original": 28,
-        "quote": 10,
-        "reblog": 0,
-        "reply": 0,
-        "total": 38,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-13",
-        "original": 18,
-        "quote": 4,
-        "reblog": 0,
-        "reply": 0,
-        "total": 22,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-14",
-        "original": 37,
-        "quote": 0,
-        "reblog": 2,
-        "reply": 0,
-        "total": 39,
-        "deleted": 1
-      },
-      {
-        "et_date": "2026-10-15",
-        "original": 17,
-        "quote": 2,
-        "reblog": 0,
-        "reply": 0,
-        "total": 19,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-16",
-        "original": 10,
-        "quote": 2,
-        "reblog": 2,
-        "reply": 0,
-        "total": 14,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-17",
-        "original": 9,
-        "quote": 0,
-        "reblog": 0,
-        "reply": 0,
-        "total": 9,
-        "deleted": 0
-      },
-      {
-        "et_date": "2026-10-18",
-        "original": 16,
-        "quote": 2,
-        "reblog": 1,
-        "reply": 0,
-        "total": 19,
-        "deleted": 0
-      },
       {
         "et_date": "2026-10-19",
         "original": 48,
@@ -676,266 +337,346 @@
         "reply": 0,
         "total": 7,
         "deleted": 0
+      },
+      {
+        "et_date": "2026-11-10",
+        "original": 9,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 9,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-11",
+        "original": 5,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 5,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-12",
+        "original": 12,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 12,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-13",
+        "original": 4,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 4,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-14",
+        "original": 10,
+        "quote": 7,
+        "reblog": 0,
+        "reply": 0,
+        "total": 17,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-15",
+        "original": 11,
+        "quote": 3,
+        "reblog": 0,
+        "reply": 0,
+        "total": 14,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-16",
+        "original": 10,
+        "quote": 2,
+        "reblog": 0,
+        "reply": 0,
+        "total": 12,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-17",
+        "original": 1,
+        "quote": 1,
+        "reblog": 0,
+        "reply": 0,
+        "total": 2,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-18",
+        "original": 1,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 1,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-19",
+        "original": 23,
+        "quote": 4,
+        "reblog": 1,
+        "reply": 0,
+        "total": 28,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-20",
+        "original": 0,
+        "quote": 0,
+        "reblog": 1,
+        "reply": 0,
+        "total": 1,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-21",
+        "original": 40,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 40,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-22",
+        "original": 17,
+        "quote": 5,
+        "reblog": 0,
+        "reply": 0,
+        "total": 22,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-23",
+        "original": 7,
+        "quote": 2,
+        "reblog": 0,
+        "reply": 0,
+        "total": 9,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-24",
+        "original": 7,
+        "quote": 0,
+        "reblog": 1,
+        "reply": 0,
+        "total": 8,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-25",
+        "original": 5,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 5,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-26",
+        "original": 10,
+        "quote": 1,
+        "reblog": 3,
+        "reply": 0,
+        "total": 14,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-27",
+        "original": 13,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 13,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-28",
+        "original": 10,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 10,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-29",
+        "original": 7,
+        "quote": 3,
+        "reblog": 1,
+        "reply": 0,
+        "total": 11,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-11-30",
+        "original": 2,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 2,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-01",
+        "original": 6,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 6,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-02",
+        "original": 4,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 4,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-03",
+        "original": 10,
+        "quote": 3,
+        "reblog": 0,
+        "reply": 0,
+        "total": 13,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-04",
+        "original": 15,
+        "quote": 0,
+        "reblog": 1,
+        "reply": 0,
+        "total": 16,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-05",
+        "original": 15,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 15,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-06",
+        "original": 38,
+        "quote": 0,
+        "reblog": 7,
+        "reply": 0,
+        "total": 45,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-07",
+        "original": 3,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 3,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-08",
+        "original": 13,
+        "quote": 1,
+        "reblog": 4,
+        "reply": 0,
+        "total": 18,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-09",
+        "original": 5,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 5,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-10",
+        "original": 6,
+        "quote": 4,
+        "reblog": 1,
+        "reply": 0,
+        "total": 11,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-11",
+        "original": 2,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 2,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-12",
+        "original": 12,
+        "quote": 1,
+        "reblog": 0,
+        "reply": 0,
+        "total": 13,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-13",
+        "original": 4,
+        "quote": 1,
+        "reblog": 0,
+        "reply": 0,
+        "total": 5,
+        "deleted": 0
       }
     ],
     "hour_histogram": [
-      74,
-      40,
+      48,
       13,
       2,
-      3,
-      7,
-      22,
-      132,
-      186,
-      69,
-      97,
+      0,
+      1,
+      10,
+      41,
+      77,
+      165,
+      50,
+      85,
+      44,
+      68,
       55,
-      58,
-      75,
-      144,
-      133,
-      114,
-      78,
-      221,
-      53,
-      61,
-      36,
-      72,
-      48
+      127,
+      137,
+      126,
+      65,
+      191,
+      68,
+      42,
+      34,
+      32,
+      31
     ],
     "overnight_share": {
-      "overnight": 139,
-      "total": 1793,
-      "share": 0.07752370329057445
+      "overnight": 74,
+      "total": 1512,
+      "share": 0.04894179894179894
     },
     "bursts": [
-      {
-        "start_et": "2026-09-17T22:13:54-04:00",
-        "end_et": "2026-09-17T22:22:39-04:00",
-        "count": 5,
-        "kinds": {
-          "original": 5
-        }
-      },
-      {
-        "start_et": "2026-09-18T14:09:16-04:00",
-        "end_et": "2026-09-18T14:35:53-04:00",
-        "count": 16,
-        "kinds": {
-          "original": 15,
-          "reblog": 1
-        }
-      },
-      {
-        "start_et": "2026-09-21T00:57:41-04:00",
-        "end_et": "2026-09-21T01:07:05-04:00",
-        "count": 5,
-        "kinds": {
-          "original": 5
-        }
-      },
-      {
-        "start_et": "2026-09-24T08:20:00-04:00",
-        "end_et": "2026-09-24T08:24:50-04:00",
-        "count": 6,
-        "kinds": {
-          "original": 6
-        }
-      },
-      {
-        "start_et": "2026-09-24T08:36:10-04:00",
-        "end_et": "2026-09-24T08:38:01-04:00",
-        "count": 7,
-        "kinds": {
-          "original": 1,
-          "quote": 1,
-          "reblog": 5
-        }
-      },
-      {
-        "start_et": "2026-09-24T15:22:25-04:00",
-        "end_et": "2026-09-24T15:32:20-04:00",
-        "count": 6,
-        "kinds": {
-          "original": 6
-        }
-      },
-      {
-        "start_et": "2026-09-25T20:35:42-04:00",
-        "end_et": "2026-09-25T20:56:03-04:00",
-        "count": 18,
-        "kinds": {
-          "original": 18
-        }
-      },
-      {
-        "start_et": "2026-09-26T06:27:52-04:00",
-        "end_et": "2026-09-26T06:32:40-04:00",
-        "count": 9,
-        "kinds": {
-          "original": 9
-        }
-      },
-      {
-        "start_et": "2026-09-26T09:13:15-04:00",
-        "end_et": "2026-09-26T09:25:28-04:00",
-        "count": 17,
-        "kinds": {
-          "original": 17
-        }
-      },
-      {
-        "start_et": "2026-09-26T18:01:04-04:00",
-        "end_et": "2026-09-26T18:12:14-04:00",
-        "count": 16,
-        "kinds": {
-          "original": 16
-        }
-      },
-      {
-        "start_et": "2026-09-27T16:50:24-04:00",
-        "end_et": "2026-09-27T16:51:58-04:00",
-        "count": 7,
-        "kinds": {
-          "original": 7
-        }
-      },
-      {
-        "start_et": "2026-09-27T17:35:58-04:00",
-        "end_et": "2026-09-27T17:36:53-04:00",
-        "count": 7,
-        "kinds": {
-          "original": 7
-        }
-      },
-      {
-        "start_et": "2026-09-28T00:25:05-04:00",
-        "end_et": "2026-09-28T00:29:12-04:00",
-        "count": 7,
-        "kinds": {
-          "original": 7
-        }
-      },
-      {
-        "start_et": "2026-09-28T07:32:26-04:00",
-        "end_et": "2026-09-28T07:38:48-04:00",
-        "count": 6,
-        "kinds": {
-          "original": 6
-        }
-      },
-      {
-        "start_et": "2026-09-30T22:17:58-04:00",
-        "end_et": "2026-09-30T22:25:30-04:00",
-        "count": 14,
-        "kinds": {
-          "original": 11,
-          "reblog": 3
-        }
-      },
-      {
-        "start_et": "2026-10-02T22:52:34-04:00",
-        "end_et": "2026-10-02T23:02:09-04:00",
-        "count": 6,
-        "kinds": {
-          "original": 6
-        }
-      },
-      {
-        "start_et": "2026-10-03T07:12:09-04:00",
-        "end_et": "2026-10-03T07:21:16-04:00",
-        "count": 9,
-        "kinds": {
-          "original": 5,
-          "quote": 4
-        }
-      },
-      {
-        "start_et": "2026-10-04T08:19:46-04:00",
-        "end_et": "2026-10-04T08:23:09-04:00",
-        "count": 6,
-        "kinds": {
-          "original": 5,
-          "quote": 1
-        }
-      },
-      {
-        "start_et": "2026-10-04T13:03:35-04:00",
-        "end_et": "2026-10-04T13:09:53-04:00",
-        "count": 19,
-        "kinds": {
-          "original": 19
-        }
-      },
-      {
-        "start_et": "2026-10-07T07:06:55-04:00",
-        "end_et": "2026-10-07T07:07:39-04:00",
-        "count": 5,
-        "kinds": {
-          "original": 3,
-          "quote": 2
-        }
-      },
-      {
-        "start_et": "2026-10-10T01:55:42-04:00",
-        "end_et": "2026-10-10T02:06:28-04:00",
-        "count": 12,
-        "kinds": {
-          "original": 10,
-          "quote": 2
-        }
-      },
-      {
-        "start_et": "2026-10-11T22:45:50-04:00",
-        "end_et": "2026-10-11T22:49:50-04:00",
-        "count": 5,
-        "kinds": {
-          "original": 3,
-          "quote": 2
-        }
-      },
-      {
-        "start_et": "2026-10-12T07:08:27-04:00",
-        "end_et": "2026-10-12T07:24:51-04:00",
-        "count": 23,
-        "kinds": {
-          "original": 13,
-          "quote": 10
-        }
-      },
-      {
-        "start_et": "2026-10-12T10:18:31-04:00",
-        "end_et": "2026-10-12T10:25:50-04:00",
-        "count": 5,
-        "kinds": {
-          "original": 5
-        }
-      },
-      {
-        "start_et": "2026-10-14T00:10:30-04:00",
-        "end_et": "2026-10-14T00:21:23-04:00",
-        "count": 7,
-        "kinds": {
-          "original": 7
-        }
-      },
-      {
-        "start_et": "2026-10-14T01:14:33-04:00",
-        "end_et": "2026-10-14T01:25:22-04:00",
-        "count": 9,
-        "kinds": {
-          "original": 9
-        }
-      },
-      {
-        "start_et": "2026-10-14T07:49:09-04:00",
-        "end_et": "2026-10-14T07:53:09-04:00",
-        "count": 5,
-        "kinds": {
-          "original": 5
-        }
-      },
       {
         "start_et": "2026-10-19T21:16:18-04:00",
         "end_et": "2026-10-19T21:26:13-04:00",
@@ -1312,27 +1053,140 @@
           "original": 5,
           "quote": 2
         }
+      },
+      {
+        "start_et": "2026-11-14T14:27:12-05:00",
+        "end_et": "2026-11-14T14:35:21-05:00",
+        "count": 7,
+        "kinds": {
+          "original": 1,
+          "quote": 6
+        }
+      },
+      {
+        "start_et": "2026-11-15T20:51:36-05:00",
+        "end_et": "2026-11-15T20:58:50-05:00",
+        "count": 6,
+        "kinds": {
+          "original": 3,
+          "quote": 3
+        }
+      },
+      {
+        "start_et": "2026-11-19T08:20:36-05:00",
+        "end_et": "2026-11-19T08:31:24-05:00",
+        "count": 8,
+        "kinds": {
+          "original": 6,
+          "quote": 1,
+          "reblog": 1
+        }
+      },
+      {
+        "start_et": "2026-11-21T15:13:28-05:00",
+        "end_et": "2026-11-21T15:33:52-05:00",
+        "count": 18,
+        "kinds": {
+          "original": 18
+        }
+      },
+      {
+        "start_et": "2026-11-21T15:51:21-05:00",
+        "end_et": "2026-11-21T16:14:53-05:00",
+        "count": 22,
+        "kinds": {
+          "original": 22
+        }
+      },
+      {
+        "start_et": "2026-11-22T10:01:07-05:00",
+        "end_et": "2026-11-22T10:09:51-05:00",
+        "count": 8,
+        "kinds": {
+          "original": 4,
+          "quote": 4
+        }
+      },
+      {
+        "start_et": "2026-11-27T14:47:39-05:00",
+        "end_et": "2026-11-27T14:58:14-05:00",
+        "count": 9,
+        "kinds": {
+          "original": 9
+        }
+      },
+      {
+        "start_et": "2026-11-28T09:21:17-05:00",
+        "end_et": "2026-11-28T09:23:18-05:00",
+        "count": 7,
+        "kinds": {
+          "original": 7
+        }
+      },
+      {
+        "start_et": "2026-12-04T06:23:09-05:00",
+        "end_et": "2026-12-04T06:33:28-05:00",
+        "count": 8,
+        "kinds": {
+          "original": 7,
+          "reblog": 1
+        }
+      },
+      {
+        "start_et": "2026-12-05T16:04:50-05:00",
+        "end_et": "2026-12-05T16:07:45-05:00",
+        "count": 5,
+        "kinds": {
+          "original": 5
+        }
+      },
+      {
+        "start_et": "2026-12-06T12:22:04-05:00",
+        "end_et": "2026-12-06T12:22:59-05:00",
+        "count": 6,
+        "kinds": {
+          "original": 6
+        }
+      },
+      {
+        "start_et": "2026-12-06T18:39:04-05:00",
+        "end_et": "2026-12-06T18:40:01-05:00",
+        "count": 5,
+        "kinds": {
+          "original": 5
+        }
+      },
+      {
+        "start_et": "2026-12-06T23:22:01-05:00",
+        "end_et": "2026-12-06T23:40:02-05:00",
+        "count": 9,
+        "kinds": {
+          "original": 2,
+          "reblog": 7
+        }
+      },
+      {
+        "start_et": "2026-12-08T06:30:22-05:00",
+        "end_et": "2026-12-08T06:40:49-05:00",
+        "count": 8,
+        "kinds": {
+          "original": 3,
+          "reblog": 4,
+          "quote": 1
+        }
+      },
+      {
+        "start_et": "2026-12-10T06:09:46-05:00",
+        "end_et": "2026-12-10T06:12:19-05:00",
+        "count": 9,
+        "kinds": {
+          "original": 4,
+          "quote": 4,
+          "reblog": 1
+        }
       }
     ],
     "deletions": [
-      {
-        "ts_id": "117335096216476204",
-        "created_at_et": "2026-09-25T22:58:02-04:00",
-        "kind": "reblog",
-        "lifetime_min": 84.90000016987324,
-        "deletion_window_min": 84.90000016987324,
-        "deleted_source": "trumpstruth",
-        "snippet": "A beautiful evening at last nights incredible State Dinner hosted by President @realDonaldTrump and First Lady @MelaniaT"
-      },
-      {
-        "ts_id": "117437722978811146",
-        "created_at_et": "2026-10-14T01:57:22-04:00",
-        "kind": "reblog",
-        "lifetime_min": 84.41666677594185,
-        "deletion_window_min": 84.41666677594185,
-        "deleted_source": "trumpstruth",
-        "snippet": ""
-      },
       {
         "ts_id": "117549213884914402",
         "created_at_et": "2026-11-02T17:30:59-05:00",
@@ -1346,10 +1200,10 @@
     "top_reblogged_accounts": [
       {
         "account": "realDonaldTrump",
-        "count": 58
+        "count": 47
       },
       {
-        "account": "DanScavino",
+        "account": "1776WeThePeople1776Q",
         "count": 3
       },
       {
@@ -1357,77 +1211,81 @@
         "count": 3
       },
       {
+        "account": "WhiteHouse",
+        "count": 2
+      },
+      {
         "account": "jmclghln",
         "count": 2
       },
       {
+        "account": "1776WeThePeople1776QGOOD",
+        "count": 1
+      },
+      {
+        "account": "1776WeThePeople1776QTRUTH",
+        "count": 1
+      },
+      {
+        "account": "HBTX8",
+        "count": 1
+      },
+      {
+        "account": "MelaniaTrump",
+        "count": 1
+      },
+      {
         "account": "RealRogerStone",
-        "count": 1
-      },
-      {
-        "account": "WhiteHouse",
-        "count": 1
-      },
-      {
-        "account": "katiezacharia",
-        "count": 1
-      },
-      {
-        "account": "marklevinshow",
-        "count": 1
-      },
-      {
-        "account": "mrddmia",
         "count": 1
       }
     ],
     "link_domains": [],
     "media_mix": {
-      "no_media": 1064,
-      "image_only": 421,
-      "video_only": 308,
+      "no_media": 957,
+      "image_only": 416,
+      "video_only": 139,
       "mixed": 0,
       "media_items_by_type": {
-        "image": 482,
-        "video": 308
+        "image": 500,
+        "video": 139
       }
     },
     "engagement_stats": {
       "original": {
-        "n": 1485,
+        "n": 1203,
         "favourites": {
-          "median": 6846,
-          "p90": 17697
+          "median": 5721,
+          "p90": 20050
         },
         "reblogs": {
-          "median": 1687,
-          "p90": 4565
+          "median": 1461,
+          "p90": 5016
         },
         "replies": {
-          "median": 208,
-          "p90": 1723
+          "median": 179,
+          "p90": 2088
         }
       },
       "quote": {
-        "n": 160,
+        "n": 147,
         "favourites": {
-          "median": 6030,
-          "p90": 14282
+          "median": 6571,
+          "p90": 17639
         },
         "reblogs": {
-          "median": 1699,
-          "p90": 3827
+          "median": 1740,
+          "p90": 4948
         },
         "replies": {
           "median": 245,
-          "p90": 1118
+          "p90": 1317
         }
       },
       "reblog": {
-        "n": 70,
+        "n": 66,
         "favourites": {
           "median": 1,
-          "p90": 4
+          "p90": 6
         },
         "reblogs": {
           "median": 0,
@@ -1440,9 +1298,9 @@
       }
     },
     "longest_silence": {
-      "gap_min": 1088.2,
-      "from_et": "2026-09-15T22:19:13-04:00",
-      "to_et": "2026-09-16T16:27:25-04:00"
+      "gap_min": 1870.35,
+      "from_et": "2026-11-20T08:03:07-05:00",
+      "to_et": "2026-11-21T15:13:28-05:00"
     },
     "edits": {
       "count": 0,
@@ -1450,9 +1308,9 @@
     }
   },
   "meta": {
-    "start": "2026-11-10",
-    "end": "2026-11-16",
-    "trailing_start": "2026-09-15",
-    "trailing_end": "2026-11-09"
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "trailing_start": "2026-10-19",
+    "trailing_end": "2026-12-13"
   }
 }
