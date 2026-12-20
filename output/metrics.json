@@ -32,9 +32,9 @@
         "et_date": "2026-12-17",
         "original": 6,
         "quote": 3,
-        "reblog": 0,
+        "reblog": 2,
         "reply": 0,
-        "total": 9,
+        "total": 11,
         "deleted": 0
       },
       {
@@ -53,15 +53,15 @@
         "reblog": 0,
         "reply": 0,
         "total": 12,
-        "deleted": 0
+        "deleted": 2
       },
       {
         "et_date": "2026-12-20",
-        "original": 1,
-        "quote": 0,
-        "reblog": 0,
+        "original": 3,
+        "quote": 1,
+        "reblog": 1,
         "reply": 0,
-        "total": 1,
+        "total": 5,
         "deleted": 0
       }
     ],
@@ -73,7 +73,7 @@
       0,
       0,
       1,
-      12,
+      18,
       1,
       0,
       2,
@@ -93,8 +93,8 @@
     ],
     "overnight_share": {
       "overnight": 1,
-      "total": 46,
-      "share": 0.021739130434782608
+      "total": 52,
+      "share": 0.019230769230769232
     },
     "bursts": [
       {
@@ -115,16 +115,48 @@
         }
       }
     ],
-    "deletions": [],
-    "top_reblogged_accounts": [],
+    "deletions": [
+      {
+        "ts_id": "117814965293166289",
+        "created_at_et": "2026-12-19T15:55:03-05:00",
+        "kind": "original",
+        "lifetime_min": 555.1833334565163,
+        "deletion_window_min": 555.1833334565163,
+        "deleted_source": "trumpstruth",
+        "snippet": ""
+      },
+      {
+        "ts_id": "117815559713358996",
+        "created_at_et": "2026-12-19T18:26:13-05:00",
+        "kind": "original",
+        "lifetime_min": 445.16666673123837,
+        "deletion_window_min": 445.16666673123837,
+        "deleted_source": "trumpstruth",
+        "snippet": ""
+      }
+    ],
+    "top_reblogged_accounts": [
+      {
+        "account": "Schoenlaw",
+        "count": 1
+      },
+      {
+        "account": "markaalford",
+        "count": 1
+      },
+      {
+        "account": "repjasonsmith",
+        "count": 1
+      }
+    ],
     "link_domains": [],
     "media_mix": {
-      "no_media": 20,
-      "image_only": 26,
+      "no_media": 24,
+      "image_only": 28,
       "video_only": 0,
       "mixed": 0,
       "media_items_by_type": {
-        "image": 31
+        "image": 33
       }
     },
     "engagement_stats": {},
@@ -574,8 +606,8 @@
       },
       {
         "et_date": "2026-12-06",
-        "original": 38,
-        "quote": 0,
+        "original": 24,
+        "quote": 14,
         "reblog": 7,
         "reply": 0,
         "total": 45,
@@ -1145,7 +1177,8 @@
         "end_et": "2026-12-06T12:22:59-05:00",
         "count": 6,
         "kinds": {
-          "original": 6
+          "original": 3,
+          "quote": 3
         }
       },
       {
@@ -1153,7 +1186,8 @@
         "end_et": "2026-12-06T18:40:01-05:00",
         "count": 5,
         "kinds": {
-          "original": 5
+          "original": 3,
+          "quote": 2
         }
       },
       {
@@ -1161,8 +1195,9 @@
         "end_et": "2026-12-06T23:40:02-05:00",
         "count": 9,
         "kinds": {
-          "original": 2,
-          "reblog": 7
+          "original": 1,
+          "reblog": 7,
+          "quote": 1
         }
       },
       {
@@ -1204,7 +1239,7 @@
       },
       {
         "account": "1776WeThePeople1776Q",
-        "count": 3
+        "count": 5
       },
       {
         "account": "Schoenlaw",
@@ -1219,14 +1254,6 @@
         "count": 2
       },
       {
-        "account": "1776WeThePeople1776QGOOD",
-        "count": 1
-      },
-      {
-        "account": "1776WeThePeople1776QTRUTH",
-        "count": 1
-      },
-      {
         "account": "HBTX8",
         "count": 1
       },
@@ -1237,48 +1264,56 @@
       {
         "account": "RealRogerStone",
         "count": 1
+      },
+      {
+        "account": "SebGorka",
+        "count": 1
+      },
+      {
+        "account": "joemccuiston",
+        "count": 1
       }
     ],
     "link_domains": [],
     "media_mix": {
-      "no_media": 957,
-      "image_only": 416,
+      "no_media": 949,
+      "image_only": 424,
       "video_only": 139,
       "mixed": 0,
       "media_items_by_type": {
-        "image": 500,
+        "image": 508,
         "video": 139
       }
     },
     "engagement_stats": {
       "original": {
-        "n": 1203,
+        "n": 1189,
         "favourites": {
-          "median": 5721,
-          "p90": 20050
+          "median": 5582,
+          "p90": 20144
         },
         "reblogs": {
-          "median": 1461,
-          "p90": 5016
+          "median": 1413,
+          "p90": 5028
         },
         "replies": {
-          "median": 179,
-          "p90": 2088
+          "median": 174,
+          "p90": 2125
         }
       },
       "quote": {
-        "n": 147,
+        "n": 161,
         "favourites": {
-          "median": 6571,
-          "p90": 17639
+          "median": 7148,
+          "p90": 17610
         },
         "reblogs": {
-          "median": 1740,
-          "p90": 4948
+          "median": 1833,
+          "p90": 4677
         },
         "replies": {
-          "median": 245,
-          "p90": 1317
+          "median": 290,
+          "p90": 1295
         }
       },
       "reblog": {

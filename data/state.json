@@ -2,17 +2,17 @@
   "sources": {
     "api": {
       "last_ok_at": "2026-09-11T20:10:44Z",
-      "last_probe_at": "2026-12-20T08:02:34Z",
+      "last_probe_at": "2026-12-20T14:29:31Z",
       "last_probe_status": 403,
-      "last_run_at": "2026-12-20T08:01:58Z",
+      "last_run_at": "2026-12-20T14:28:55Z",
       "reachable": false,
       "statuses_count": 36554
     },
     "cnn": {
       "etag": "\"204f0170d061226fc088b1ec431b05b3-3\"",
       "last_modified": "Thu, 10 Dec 2026 22:14:40 GMT",
-      "last_ok_at": "2026-12-20T08:01:58Z",
-      "last_run_at": "2026-12-20T08:01:52Z"
+      "last_ok_at": "2026-12-20T14:28:55Z",
+      "last_run_at": "2026-12-20T14:28:54Z"
     },
     "trumpstruth": {
       "backfill": {
@@ -21,9 +21,9 @@
         "removed_cursor": null,
         "removed_page": 1
       },
-      "last_ok_at": "2026-12-20T08:01:52Z",
-      "last_run_at": "2026-12-20T07:56:49Z",
-      "max_trumpstruth_id": 43808,
+      "last_ok_at": "2026-12-20T14:28:54Z",
+      "last_run_at": "2026-12-20T14:23:53Z",
+      "max_trumpstruth_id": 44006,
       "other_account_ids": [
         40894,
         40917,
@@ -50,7 +50,19 @@
         43735,
         43737,
         43739,
-        43775
+        43775,
+        43883,
+        43885,
+        43887,
+        43889,
+        43896,
+        43899,
+        43901,
+        43903,
+        43905,
+        43973,
+        43975,
+        44003
       ],
       "processed_removed_ids": [
         34017,
