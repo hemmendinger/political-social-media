@@ -57,11 +57,11 @@
       },
       {
         "et_date": "2026-12-24",
-        "original": 0,
+        "original": 1,
         "quote": 0,
         "reblog": 0,
         "reply": 0,
-        "total": 0,
+        "total": 1,
         "deleted": 0
       }
     ],
@@ -73,7 +73,7 @@
       0,
       0,
       0,
-      10,
+      11,
       1,
       2,
       0,
@@ -93,8 +93,8 @@
     ],
     "overnight_share": {
       "overnight": 2,
-      "total": 95,
-      "share": 0.021052631578947368
+      "total": 96,
+      "share": 0.020833333333333332
     },
     "bursts": [
       {
@@ -157,33 +157,33 @@
     "media_mix": {
       "no_media": 33,
       "image_only": 48,
-      "video_only": 14,
+      "video_only": 15,
       "mixed": 0,
       "media_items_by_type": {
         "image": 52,
-        "video": 14
+        "video": 15
       }
     },
     "engagement_stats": {
       "original": {
-        "n": 81,
+        "n": 82,
         "favourites": {
-          "median": 13881,
+          "median": 14717,
           "p90": 22909
         },
         "reblogs": {
-          "median": 3009,
+          "median": 3108,
           "p90": 5816
         },
         "replies": {
-          "median": 603,
+          "median": 624,
           "p90": 2598
         }
       },
       "quote": {
         "n": 11,
         "favourites": {
-          "median": 13112,
+          "median": 14003,
           "p90": 26146
         },
         "reblogs": {
@@ -191,7 +191,7 @@
           "p90": 8620
         },
         "replies": {
-          "median": 802,
+          "median": 853,
           "p90": 2827
         }
       },
