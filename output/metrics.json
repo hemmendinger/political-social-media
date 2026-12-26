@@ -141,15 +141,15 @@
       "original": {
         "n": 72,
         "favourites": {
-          "median": 14717,
-          "p90": 26242
+          "median": 14719,
+          "p90": 27001
         },
         "reblogs": {
           "median": 3273,
           "p90": 6497
         },
         "replies": {
-          "median": 603,
+          "median": 629,
           "p90": 2832
         }
       },
