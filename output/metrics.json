@@ -2,15 +2,6 @@
   "window": {
     "posts_by_day": [
       {
-        "et_date": "2026-12-19",
-        "original": 11,
-        "quote": 1,
-        "reblog": 0,
-        "reply": 0,
-        "total": 12,
-        "deleted": 2
-      },
-      {
         "et_date": "2026-12-20",
         "original": 23,
         "quote": 2,
@@ -57,11 +48,20 @@
       },
       {
         "et_date": "2026-12-25",
-        "original": 7,
+        "original": 8,
         "quote": 0,
         "reblog": 2,
         "reply": 0,
-        "total": 9,
+        "total": 10,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-26",
+        "original": 0,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 0,
         "deleted": 0
       }
     ],
@@ -73,7 +73,7 @@
       0,
       0,
       1,
-      6,
+      5,
       1,
       3,
       1,
@@ -81,20 +81,20 @@
       3,
       4,
       3,
-      6,
+      0,
       4,
-      9,
-      8,
+      6,
+      6,
       3,
-      1,
+      2,
       3,
       27,
       9
     ],
     "overnight_share": {
       "overnight": 2,
-      "total": 96,
-      "share": 0.020833333333333332
+      "total": 85,
+      "share": 0.023529411764705882
     },
     "bursts": [
       {
@@ -115,26 +115,7 @@
         }
       }
     ],
-    "deletions": [
-      {
-        "ts_id": "117814965293166289",
-        "created_at_et": "2026-12-19T15:55:03-05:00",
-        "kind": "original",
-        "lifetime_min": 555.1833334565163,
-        "deletion_window_min": 555.1833334565163,
-        "deleted_source": "trumpstruth",
-        "snippet": ""
-      },
-      {
-        "ts_id": "117815559713358996",
-        "created_at_et": "2026-12-19T18:26:13-05:00",
-        "kind": "original",
-        "lifetime_min": 445.16666673123837,
-        "deletion_window_min": 445.16666673123837,
-        "deleted_source": "trumpstruth",
-        "snippet": ""
-      }
-    ],
+    "deletions": [],
     "top_reblogged_accounts": [
       {
         "account": "realDonaldTrump",
@@ -148,43 +129,28 @@
     "link_domains": [],
     "media_mix": {
       "no_media": 34,
-      "image_only": 48,
-      "video_only": 14,
+      "image_only": 38,
+      "video_only": 13,
       "mixed": 0,
       "media_items_by_type": {
-        "image": 52,
-        "video": 14
+        "image": 42,
+        "video": 13
       }
     },
     "engagement_stats": {
       "original": {
-        "n": 81,
+        "n": 72,
         "favourites": {
-          "median": 14788,
-          "p90": 25255
+          "median": 14717,
+          "p90": 26242
         },
         "reblogs": {
-          "median": 3108,
-          "p90": 5963
+          "median": 3273,
+          "p90": 6497
         },
         "replies": {
           "median": 603,
           "p90": 2832
-        }
-      },
-      "quote": {
-        "n": 10,
-        "favourites": {
-          "median": 14293,
-          "p90": 20968
-        },
-        "reblogs": {
-          "median": 3960,
-          "p90": 5978
-        },
-        "replies": {
-          "median": 649,
-          "p90": 1524
         }
       },
       "reblog": {
@@ -201,6 +167,21 @@
           "median": 0,
           "p90": 0
         }
+      },
+      "quote": {
+        "n": 9,
+        "favourites": {
+          "median": 14293,
+          "p90": 26146
+        },
+        "reblogs": {
+          "median": 3960,
+          "p90": 8620
+        },
+        "replies": {
+          "median": 649,
+          "p90": 2827
+        }
       }
     },
     "longest_silence": {
@@ -215,15 +196,6 @@
   },
   "trailing": {
     "posts_by_day": [
-      {
-        "et_date": "2026-10-24",
-        "original": 16,
-        "quote": 4,
-        "reblog": 2,
-        "reply": 0,
-        "total": 22,
-        "deleted": 0
-      },
       {
         "et_date": "2026-10-25",
         "original": 18,
@@ -718,6 +690,15 @@
         "reply": 0,
         "total": 10,
         "deleted": 0
+      },
+      {
+        "et_date": "2026-12-19",
+        "original": 11,
+        "quote": 1,
+        "reblog": 0,
+        "reply": 0,
+        "total": 12,
+        "deleted": 2
       }
     ],
     "hour_histogram": [
@@ -729,27 +710,27 @@
       8,
       34,
       85,
-      155,
-      30,
-      67,
+      150,
+      27,
+      64,
       40,
-      66,
-      55,
-      119,
-      131,
-      121,
+      65,
       54,
-      136,
+      116,
+      137,
+      121,
+      57,
+      138,
       66,
       36,
-      14,
-      20,
-      22
+      13,
+      19,
+      19
     ],
     "overnight_share": {
       "overnight": 30,
-      "total": 1281,
-      "share": 0.0234192037470726
+      "total": 1271,
+      "share": 0.023603461841070025
     },
     "bursts": [
       {
@@ -1185,12 +1166,30 @@
         "deletion_window_min": 171.51666641235352,
         "deleted_source": "trumpstruth",
         "snippet": "The reason nobody can find the FAKE Dan Sullivan is that the Lawyers have “scooped” him up, and are hiding him as they t"
+      },
+      {
+        "ts_id": "117814965293166289",
+        "created_at_et": "2026-12-19T15:55:03-05:00",
+        "kind": "original",
+        "lifetime_min": 555.1833334565163,
+        "deletion_window_min": 555.1833334565163,
+        "deleted_source": "trumpstruth",
+        "snippet": ""
+      },
+      {
+        "ts_id": "117815559713358996",
+        "created_at_et": "2026-12-19T18:26:13-05:00",
+        "kind": "original",
+        "lifetime_min": 445.16666673123837,
+        "deletion_window_min": 445.16666673123837,
+        "deleted_source": "trumpstruth",
+        "snippet": ""
       }
     ],
     "top_reblogged_accounts": [
       {
         "account": "realDonaldTrump",
-        "count": 44
+        "count": 42
       },
       {
         "account": "1776WeThePeople1776Q",
@@ -1231,48 +1230,48 @@
     ],
     "link_domains": [],
     "media_mix": {
-      "no_media": 794,
-      "image_only": 373,
-      "video_only": 114,
+      "no_media": 780,
+      "image_only": 378,
+      "video_only": 113,
       "mixed": 0,
       "media_items_by_type": {
-        "image": 442,
-        "video": 114
+        "image": 447,
+        "video": 113
       }
     },
     "engagement_stats": {
       "original": {
-        "n": 1030,
+        "n": 1024,
         "favourites": {
-          "median": 6070,
-          "p90": 22392
+          "median": 5937,
+          "p90": 22574
         },
         "reblogs": {
-          "median": 1524,
-          "p90": 5516
+          "median": 1483,
+          "p90": 5604
         },
         "replies": {
-          "median": 190,
-          "p90": 2409
+          "median": 187,
+          "p90": 2461
         }
       },
       "quote": {
-        "n": 112,
+        "n": 109,
         "favourites": {
-          "median": 9379,
-          "p90": 19798
+          "median": 9399,
+          "p90": 19960
         },
         "reblogs": {
-          "median": 2682,
-          "p90": 5355
+          "median": 2871,
+          "p90": 5561
         },
         "replies": {
-          "median": 534,
-          "p90": 1913
+          "median": 562,
+          "p90": 2144
         }
       },
       "reblog": {
-        "n": 64,
+        "n": 62,
         "favourites": {
           "median": 1,
           "p90": 6
@@ -1298,9 +1297,9 @@
     }
   },
   "meta": {
-    "start": "2026-12-19",
-    "end": "2026-12-25",
-    "trailing_start": "2026-10-24",
-    "trailing_end": "2026-12-18"
+    "start": "2026-12-20",
+    "end": "2026-12-26",
+    "trailing_start": "2026-10-25",
+    "trailing_end": "2026-12-19"
   }
 }
