@@ -137,16 +137,16 @@
       "original": {
         "n": 50,
         "favourites": {
-          "median": 13720,
-          "p90": 29003
+          "median": 14039,
+          "p90": 29501
         },
         "reblogs": {
-          "median": 2922,
+          "median": 3036,
           "p90": 6497
         },
         "replies": {
-          "median": 582,
-          "p90": 3324
+          "median": 601,
+          "p90": 3331
         }
       },
       "quote": {

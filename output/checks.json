@@ -4,6 +4,7 @@
   "soft": [
     "present_count_drift:present=39261,api_statuses_count=36554,diff=2707",
     "single_source_recent_posts:1 (e.g. 117814965293166289)",
+    "stale_newest_post:2026-12-27T02:12:12Z",
     "spike_days:2026-10-30(102), 2026-10-31(116), 2026-11-02(140), 2026-11-03(190), 2026-12-06(45), 2026-12-22(32)"
   ],
   "stats": {
@@ -82,7 +83,7 @@
       "api,cnn,trumpstruth": 20
     },
     "deletions": 103,
-    "engagement_rows": 153464,
+    "engagement_rows": 153601,
     "months_present": [
       "2022-02",
       "2022-04",
