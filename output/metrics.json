@@ -2,15 +2,6 @@
   "window": {
     "posts_by_day": [
       {
-        "et_date": "2026-12-20",
-        "original": 23,
-        "quote": 2,
-        "reblog": 2,
-        "reply": 0,
-        "total": 27,
-        "deleted": 0
-      },
-      {
         "et_date": "2026-12-21",
         "original": 8,
         "quote": 0,
@@ -63,38 +54,47 @@
         "reply": 0,
         "total": 1,
         "deleted": 0
+      },
+      {
+        "et_date": "2026-12-27",
+        "original": 0,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 0,
+        "deleted": 0
       }
     ],
     "hour_histogram": [
-      2,
+      1,
       0,
       0,
       0,
       0,
       0,
       1,
-      5,
+      1,
       1,
       3,
       1,
       2,
       3,
-      4,
       3,
       0,
-      4,
+      0,
+      0,
       6,
-      6,
+      3,
       3,
       2,
-      4,
+      1,
       27,
-      9
+      1
     ],
     "overnight_share": {
-      "overnight": 2,
-      "total": 86,
-      "share": 0.023255813953488372
+      "overnight": 1,
+      "total": 59,
+      "share": 0.01694915254237288
     },
     "bursts": [
       {
@@ -119,44 +119,55 @@
     "top_reblogged_accounts": [
       {
         "account": "realDonaldTrump",
-        "count": 3
-      },
-      {
-        "account": "Schoenlaw",
-        "count": 1
+        "count": 2
       }
     ],
     "link_domains": [],
     "media_mix": {
-      "no_media": 34,
-      "image_only": 38,
-      "video_only": 14,
+      "no_media": 18,
+      "image_only": 31,
+      "video_only": 10,
       "mixed": 0,
       "media_items_by_type": {
-        "image": 42,
-        "video": 14
+        "image": 32,
+        "video": 10
       }
     },
     "engagement_stats": {
       "original": {
-        "n": 73,
+        "n": 50,
         "favourites": {
-          "median": 14770,
-          "p90": 28541
+          "median": 13720,
+          "p90": 29003
         },
         "reblogs": {
-          "median": 3459,
+          "median": 2922,
           "p90": 6497
         },
         "replies": {
-          "median": 668,
-          "p90": 2832
+          "median": 582,
+          "p90": 3324
+        }
+      },
+      "quote": {
+        "n": 7,
+        "favourites": {
+          "median": 6869,
+          "p90": 20968
+        },
+        "reblogs": {
+          "median": 2520,
+          "p90": 5978
+        },
+        "replies": {
+          "median": 291,
+          "p90": 1055
         }
       },
       "reblog": {
-        "n": 4,
+        "n": 2,
         "favourites": {
-          "median": 3,
+          "median": 6,
           "p90": 9
         },
         "reblogs": {
@@ -166,21 +177,6 @@
         "replies": {
           "median": 0,
           "p90": 0
-        }
-      },
-      "quote": {
-        "n": 9,
-        "favourites": {
-          "median": 14293,
-          "p90": 26146
-        },
-        "reblogs": {
-          "median": 3960,
-          "p90": 8620
-        },
-        "replies": {
-          "median": 649,
-          "p90": 2827
         }
       }
     },
@@ -196,15 +192,6 @@
   },
   "trailing": {
     "posts_by_day": [
-      {
-        "et_date": "2026-10-25",
-        "original": 18,
-        "quote": 1,
-        "reblog": 0,
-        "reply": 0,
-        "total": 19,
-        "deleted": 0
-      },
       {
         "et_date": "2026-10-26",
         "original": 42,
@@ -699,38 +686,47 @@
         "reply": 0,
         "total": 12,
         "deleted": 2
+      },
+      {
+        "et_date": "2026-12-20",
+        "original": 23,
+        "quote": 2,
+        "reblog": 2,
+        "reply": 0,
+        "total": 27,
+        "deleted": 0
       }
     ],
     "hour_histogram": [
       13,
       6,
-      2,
+      1,
       0,
       1,
       8,
       34,
-      85,
+      89,
       150,
-      27,
+      26,
       64,
-      40,
-      65,
+      39,
+      64,
       54,
-      116,
+      119,
       137,
-      121,
+      125,
       57,
-      138,
-      66,
-      36,
-      13,
-      19,
-      19
+      140,
+      61,
+      32,
+      15,
+      17,
+      27
     ],
     "overnight_share": {
-      "overnight": 30,
-      "total": 1271,
-      "share": 0.023603461841070025
+      "overnight": 29,
+      "total": 1279,
+      "share": 0.022673964034401875
     },
     "bursts": [
       {
@@ -1189,7 +1185,7 @@
     "top_reblogged_accounts": [
       {
         "account": "realDonaldTrump",
-        "count": 42
+        "count": 43
       },
       {
         "account": "1776WeThePeople1776Q",
@@ -1197,7 +1193,7 @@
       },
       {
         "account": "Schoenlaw",
-        "count": 3
+        "count": 4
       },
       {
         "account": "WhiteHouse",
@@ -1230,33 +1226,33 @@
     ],
     "link_domains": [],
     "media_mix": {
-      "no_media": 780,
-      "image_only": 378,
-      "video_only": 113,
+      "no_media": 784,
+      "image_only": 381,
+      "video_only": 114,
       "mixed": 0,
       "media_items_by_type": {
-        "image": 447,
-        "video": 113
+        "image": 452,
+        "video": 114
       }
     },
     "engagement_stats": {
       "original": {
-        "n": 1024,
+        "n": 1029,
         "favourites": {
-          "median": 5937,
-          "p90": 22574
+          "median": 6070,
+          "p90": 22738
         },
         "reblogs": {
-          "median": 1483,
-          "p90": 5604
+          "median": 1522,
+          "p90": 5665
         },
         "replies": {
-          "median": 187,
-          "p90": 2461
+          "median": 191,
+          "p90": 2429
         }
       },
       "quote": {
-        "n": 109,
+        "n": 110,
         "favourites": {
           "median": 9399,
           "p90": 19960
@@ -1271,7 +1267,7 @@
         }
       },
       "reblog": {
-        "n": 62,
+        "n": 64,
         "favourites": {
           "median": 1,
           "p90": 6
@@ -1297,9 +1293,9 @@
     }
   },
   "meta": {
-    "start": "2026-12-20",
-    "end": "2026-12-26",
-    "trailing_start": "2026-10-25",
-    "trailing_end": "2026-12-19"
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "trailing_start": "2026-10-26",
+    "trailing_end": "2026-12-20"
   }
 }
