@@ -2,15 +2,6 @@
   "window": {
     "posts_by_day": [
       {
-        "et_date": "2026-12-21",
-        "original": 8,
-        "quote": 0,
-        "reblog": 0,
-        "reply": 0,
-        "total": 8,
-        "deleted": 0
-      },
-      {
         "et_date": "2026-12-22",
         "original": 25,
         "quote": 7,
@@ -57,54 +48,55 @@
       },
       {
         "et_date": "2026-12-27",
-        "original": 6,
+        "original": 7,
         "quote": 0,
         "reblog": 0,
         "reply": 0,
-        "total": 6,
+        "total": 7,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-28",
+        "original": 14,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 14,
         "deleted": 0
       }
     ],
     "hour_histogram": [
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      1,
-      1,
-      1,
       3,
+      0,
+      11,
+      0,
+      0,
+      0,
+      1,
+      1,
       1,
       2,
+      1,
+      1,
       4,
       4,
       2,
       0,
       2,
-      6,
+      1,
       3,
       3,
       2,
-      1,
+      2,
       27,
       1
     ],
     "overnight_share": {
-      "overnight": 1,
-      "total": 65,
-      "share": 0.015384615384615385
+      "overnight": 14,
+      "total": 72,
+      "share": 0.19444444444444445
     },
     "bursts": [
-      {
-        "start_et": "2026-12-21T17:27:28-05:00",
-        "end_et": "2026-12-21T17:28:05-05:00",
-        "count": 5,
-        "kinds": {
-          "original": 5
-        }
-      },
       {
         "start_et": "2026-12-22T22:26:14-05:00",
         "end_et": "2026-12-22T23:00:05-05:00",
@@ -112,6 +104,14 @@
         "kinds": {
           "original": 21,
           "quote": 7
+        }
+      },
+      {
+        "start_et": "2026-12-28T02:05:10-05:00",
+        "end_et": "2026-12-28T02:08:03-05:00",
+        "count": 11,
+        "kinds": {
+          "original": 11
         }
       }
     ],
@@ -124,29 +124,29 @@
     ],
     "link_domains": [],
     "media_mix": {
-      "no_media": 21,
-      "image_only": 34,
+      "no_media": 22,
+      "image_only": 40,
       "video_only": 10,
       "mixed": 0,
       "media_items_by_type": {
-        "image": 35,
+        "image": 41,
         "video": 10
       }
     },
     "engagement_stats": {
       "original": {
-        "n": 56,
+        "n": 63,
         "favourites": {
-          "median": 13881,
-          "p90": 32046
+          "median": 10973,
+          "p90": 30226
         },
         "reblogs": {
-          "median": 3042,
-          "p90": 8049
+          "median": 2800,
+          "p90": 5420
         },
         "replies": {
-          "median": 682,
-          "p90": 3520
+          "median": 536,
+          "p90": 2607
         }
       },
       "quote": {
@@ -192,15 +192,6 @@
   },
   "trailing": {
     "posts_by_day": [
-      {
-        "et_date": "2026-10-26",
-        "original": 42,
-        "quote": 2,
-        "reblog": 0,
-        "reply": 0,
-        "total": 44,
-        "deleted": 0
-      },
       {
         "et_date": "2026-10-27",
         "original": 25,
@@ -695,10 +686,19 @@
         "reply": 0,
         "total": 27,
         "deleted": 0
+      },
+      {
+        "et_date": "2026-12-21",
+        "original": 8,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 8,
+        "deleted": 0
       }
     ],
     "hour_histogram": [
-      13,
+      14,
       6,
       1,
       0,
@@ -707,37 +707,28 @@
       34,
       89,
       150,
-      26,
+      27,
       64,
-      39,
+      40,
       64,
       54,
       119,
+      136,
+      89,
+      59,
       137,
-      125,
-      57,
-      140,
       61,
       32,
       15,
       17,
-      27
+      26
     ],
     "overnight_share": {
-      "overnight": 29,
-      "total": 1279,
-      "share": 0.022673964034401875
+      "overnight": 30,
+      "total": 1243,
+      "share": 0.02413515687851971
     },
     "bursts": [
-      {
-        "start_et": "2026-10-26T16:24:43-04:00",
-        "end_et": "2026-10-26T16:56:28-04:00",
-        "count": 35,
-        "kinds": {
-          "quote": 2,
-          "original": 33
-        }
-      },
       {
         "start_et": "2026-10-27T11:56:45-04:00",
         "end_et": "2026-10-27T12:14:59-04:00",
@@ -1151,6 +1142,14 @@
         "kinds": {
           "original": 5
         }
+      },
+      {
+        "start_et": "2026-12-21T17:27:28-05:00",
+        "end_et": "2026-12-21T17:28:05-05:00",
+        "count": 5,
+        "kinds": {
+          "original": 5
+        }
       }
     ],
     "deletions": [
@@ -1226,44 +1225,44 @@
     ],
     "link_domains": [],
     "media_mix": {
-      "no_media": 784,
-      "image_only": 381,
-      "video_only": 114,
+      "no_media": 746,
+      "image_only": 385,
+      "video_only": 112,
       "mixed": 0,
       "media_items_by_type": {
-        "image": 452,
-        "video": 114
+        "image": 456,
+        "video": 112
       }
     },
     "engagement_stats": {
       "original": {
-        "n": 1029,
+        "n": 995,
         "favourites": {
-          "median": 6070,
-          "p90": 22738
+          "median": 6491,
+          "p90": 23177
         },
         "reblogs": {
-          "median": 1522,
-          "p90": 5665
+          "median": 1563,
+          "p90": 5746
         },
         "replies": {
-          "median": 191,
-          "p90": 2429
+          "median": 214,
+          "p90": 2519
         }
       },
       "quote": {
-        "n": 110,
+        "n": 108,
         "favourites": {
-          "median": 9399,
-          "p90": 19960
+          "median": 9576,
+          "p90": 20013
         },
         "reblogs": {
-          "median": 2871,
-          "p90": 5561
+          "median": 3000,
+          "p90": 5604
         },
         "replies": {
-          "median": 562,
-          "p90": 2144
+          "median": 588,
+          "p90": 2333
         }
       },
       "reblog": {
@@ -1293,9 +1292,9 @@
     }
   },
   "meta": {
-    "start": "2026-12-21",
-    "end": "2026-12-27",
-    "trailing_start": "2026-10-26",
-    "trailing_end": "2026-12-20"
+    "start": "2026-12-22",
+    "end": "2026-12-28",
+    "trailing_start": "2026-10-27",
+    "trailing_end": "2026-12-21"
   }
 }
