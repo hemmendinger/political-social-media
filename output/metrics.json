@@ -140,7 +140,7 @@
           "p90": 38598
         },
         "reblogs": {
-          "median": 3662,
+          "median": 3890,
           "p90": 9215
         },
         "replies": {
@@ -166,16 +166,16 @@
       "quote": {
         "n": 2,
         "favourites": {
-          "median": 13267,
-          "p90": 15378
+          "median": 15911,
+          "p90": 16497
         },
         "reblogs": {
-          "median": 4023,
-          "p90": 4064
+          "median": 4133,
+          "p90": 4999
         },
         "replies": {
-          "median": 1120,
-          "p90": 1250
+          "median": 1278,
+          "p90": 1453
         }
       }
     },
