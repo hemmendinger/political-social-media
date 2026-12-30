@@ -2,15 +2,6 @@
   "window": {
     "posts_by_day": [
       {
-        "et_date": "2026-12-23",
-        "original": 6,
-        "quote": 0,
-        "reblog": 0,
-        "reply": 0,
-        "total": 6,
-        "deleted": 0
-      },
-      {
         "et_date": "2026-12-24",
         "original": 2,
         "quote": 0,
@@ -57,11 +48,20 @@
       },
       {
         "et_date": "2026-12-29",
-        "original": 9,
-        "quote": 1,
+        "original": 10,
+        "quote": 2,
         "reblog": 0,
         "reply": 0,
-        "total": 10,
+        "total": 12,
+        "deleted": 0
+      },
+      {
+        "et_date": "2026-12-30",
+        "original": 0,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 0,
         "deleted": 0
       }
     ],
@@ -75,7 +75,7 @@
       1,
       3,
       1,
-      4,
+      3,
       1,
       1,
       3,
@@ -83,18 +83,18 @@
       7,
       0,
       4,
-      1,
-      3,
+      0,
+      0,
       2,
-      3,
+      2,
       2,
       0,
-      0
+      2
     ],
     "overnight_share": {
       "overnight": 14,
-      "total": 55,
-      "share": 0.2545454545454545
+      "total": 51,
+      "share": 0.27450980392156865
     },
     "bursts": [
       {
@@ -123,29 +123,29 @@
     ],
     "link_domains": [],
     "media_mix": {
-      "no_media": 23,
-      "image_only": 26,
-      "video_only": 6,
+      "no_media": 19,
+      "image_only": 25,
+      "video_only": 7,
       "mixed": 0,
       "media_items_by_type": {
-        "image": 26,
-        "video": 6
+        "image": 25,
+        "video": 7
       }
     },
     "engagement_stats": {
       "original": {
-        "n": 52,
+        "n": 47,
         "favourites": {
-          "median": 16116,
+          "median": 15144,
           "p90": 38598
         },
         "reblogs": {
-          "median": 3743,
+          "median": 3556,
           "p90": 9215
         },
         "replies": {
-          "median": 1077,
-          "p90": 3520
+          "median": 1250,
+          "p90": 4756
         }
       },
       "reblog": {
@@ -164,18 +164,18 @@
         }
       },
       "quote": {
-        "n": 1,
+        "n": 2,
         "favourites": {
-          "median": 13228,
-          "p90": 13228
+          "median": 1619,
+          "p90": 14093
         },
         "reblogs": {
-          "median": 3547,
-          "p90": 3547
+          "median": 545,
+          "p90": 3751
         },
         "replies": {
-          "median": 1273,
-          "p90": 1273
+          "median": 179,
+          "p90": 1211
         }
       }
     },
@@ -191,15 +191,6 @@
   },
   "trailing": {
     "posts_by_day": [
-      {
-        "et_date": "2026-10-28",
-        "original": 13,
-        "quote": 3,
-        "reblog": 2,
-        "reply": 0,
-        "total": 18,
-        "deleted": 0
-      },
       {
         "et_date": "2026-10-29",
         "original": 36,
@@ -694,11 +685,20 @@
         "reply": 0,
         "total": 32,
         "deleted": 0
+      },
+      {
+        "et_date": "2026-12-23",
+        "original": 6,
+        "quote": 0,
+        "reblog": 0,
+        "reply": 0,
+        "total": 6,
+        "deleted": 0
       }
     ],
     "hour_histogram": [
-      14,
-      6,
+      13,
+      5,
       1,
       0,
       1,
@@ -706,26 +706,26 @@
       34,
       89,
       150,
-      27,
-      62,
+      28,
+      61,
       34,
       52,
       51,
       117,
-      131,
+      126,
       89,
-      59,
+      56,
       137,
       62,
-      32,
+      33,
       15,
-      44,
+      41,
       27
     ],
     "overnight_share": {
-      "overnight": 30,
-      "total": 1242,
-      "share": 0.024154589371980676
+      "overnight": 28,
+      "total": 1230,
+      "share": 0.022764227642276424
     },
     "bursts": [
       {
@@ -1183,7 +1183,7 @@
     "top_reblogged_accounts": [
       {
         "account": "realDonaldTrump",
-        "count": 43
+        "count": 42
       },
       {
         "account": "1776WeThePeople1776Q",
@@ -1195,10 +1195,6 @@
       },
       {
         "account": "WhiteHouse",
-        "count": 2
-      },
-      {
-        "account": "jmclghln",
         "count": 2
       },
       {
@@ -1214,6 +1210,10 @@
         "count": 1
       },
       {
+        "account": "jmclghln",
+        "count": 1
+      },
+      {
         "account": "joemccuiston",
         "count": 1
       },
@@ -1224,59 +1224,59 @@
     ],
     "link_domains": [],
     "media_mix": {
-      "no_media": 735,
-      "image_only": 398,
-      "video_only": 109,
+      "no_media": 726,
+      "image_only": 396,
+      "video_only": 108,
       "mixed": 0,
       "media_items_by_type": {
-        "image": 470,
-        "video": 109
+        "image": 461,
+        "video": 108
       }
     },
     "engagement_stats": {
       "original": {
-        "n": 995,
+        "n": 988,
         "favourites": {
-          "median": 6627,
-          "p90": 23177
+          "median": 6490,
+          "p90": 23697
         },
         "reblogs": {
-          "median": 1574,
-          "p90": 5746
+          "median": 1559,
+          "p90": 5781
         },
         "replies": {
-          "median": 208,
-          "p90": 2520
-        }
-      },
-      "reblog": {
-        "n": 64,
-        "favourites": {
-          "median": 1,
-          "p90": 6
-        },
-        "reblogs": {
-          "median": 0,
-          "p90": 0
-        },
-        "replies": {
-          "median": 0,
-          "p90": 0
+          "median": 202,
+          "p90": 2556
         }
       },
       "quote": {
-        "n": 107,
+        "n": 104,
         "favourites": {
-          "median": 10069,
+          "median": 10249,
           "p90": 20469
         },
         "reblogs": {
-          "median": 3109,
+          "median": 3110,
           "p90": 5767
         },
         "replies": {
           "median": 649,
           "p90": 2333
+        }
+      },
+      "reblog": {
+        "n": 62,
+        "favourites": {
+          "median": 1,
+          "p90": 5
+        },
+        "reblogs": {
+          "median": 0,
+          "p90": 0
+        },
+        "replies": {
+          "median": 0,
+          "p90": 0
         }
       }
     },
@@ -1291,9 +1291,9 @@
     }
   },
   "meta": {
-    "start": "2026-12-23",
-    "end": "2026-12-29",
-    "trailing_start": "2026-10-28",
-    "trailing_end": "2026-12-22"
+    "start": "2026-12-24",
+    "end": "2026-12-30",
+    "trailing_start": "2026-10-29",
+    "trailing_end": "2026-12-23"
   }
 }
