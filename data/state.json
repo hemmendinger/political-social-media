@@ -4,15 +4,15 @@
       "last_ok_at": "2026-09-11T20:10:44Z",
       "last_probe_at": "2026-12-29T19:53:31Z",
       "last_probe_status": 403,
-      "last_run_at": "2026-12-29T19:52:55Z",
+      "last_run_at": "2026-12-30T01:17:59Z",
       "reachable": false,
       "statuses_count": 36554
     },
     "cnn": {
-      "etag": "\"f3ab6875836b5f2f70af3d3775cef237-3\"",
-      "last_modified": "Tue, 29 Dec 2026 19:46:18 GMT",
-      "last_ok_at": "2026-12-29T19:52:55Z",
-      "last_run_at": "2026-12-29T19:52:49Z"
+      "etag": "\"0ff59004e42286b3d31b84351de32c69-3\"",
+      "last_modified": "Wed, 30 Dec 2026 01:16:04 GMT",
+      "last_ok_at": "2026-12-30T01:17:59Z",
+      "last_run_at": "2026-12-30T01:17:52Z"
     },
     "trumpstruth": {
       "backfill": {
@@ -21,9 +21,9 @@
         "removed_cursor": null,
         "removed_page": 1
       },
-      "last_ok_at": "2026-12-29T19:52:49Z",
-      "last_run_at": "2026-12-29T19:52:31Z",
-      "max_trumpstruth_id": 44122,
+      "last_ok_at": "2026-12-30T01:17:52Z",
+      "last_run_at": "2026-12-30T01:17:46Z",
+      "max_trumpstruth_id": 44123,
       "other_account_ids": [
         40894,
         40917,
