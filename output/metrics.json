@@ -57,11 +57,11 @@
       },
       {
         "et_date": "2026-12-30",
-        "original": 1,
+        "original": 3,
         "quote": 0,
-        "reblog": 0,
+        "reblog": 1,
         "reply": 0,
-        "total": 1,
+        "total": 4,
         "deleted": 0
       }
     ],
@@ -83,18 +83,18 @@
       7,
       0,
       4,
+      2,
       0,
-      0,
       2,
       2,
-      2,
+      3,
       0,
       2
     ],
     "overnight_share": {
       "overnight": 14,
-      "total": 52,
-      "share": 0.2692307692307692
+      "total": 55,
+      "share": 0.2545454545454545
     },
     "bursts": [
       {
@@ -119,33 +119,37 @@
       {
         "account": "realDonaldTrump",
         "count": 2
+      },
+      {
+        "account": "Schoenlaw",
+        "count": 1
       }
     ],
     "link_domains": [],
     "media_mix": {
-      "no_media": 20,
-      "image_only": 25,
+      "no_media": 21,
+      "image_only": 27,
       "video_only": 7,
       "mixed": 0,
       "media_items_by_type": {
-        "image": 25,
+        "image": 27,
         "video": 7
       }
     },
     "engagement_stats": {
       "original": {
-        "n": 48,
+        "n": 50,
         "favourites": {
           "median": 16246,
-          "p90": 38598
+          "p90": 32648
         },
         "reblogs": {
-          "median": 3890,
-          "p90": 9215
+          "median": 3958,
+          "p90": 7236
         },
         "replies": {
-          "median": 1272,
-          "p90": 4756
+          "median": 1174,
+          "p90": 3946
         }
       },
       "reblog": {
@@ -166,16 +170,16 @@
       "quote": {
         "n": 2,
         "favourites": {
-          "median": 15911,
-          "p90": 16497
+          "median": 16361,
+          "p90": 18817
         },
         "reblogs": {
-          "median": 4133,
-          "p90": 4999
+          "median": 4212,
+          "p90": 5588
         },
         "replies": {
-          "median": 1278,
-          "p90": 1453
+          "median": 1304,
+          "p90": 1571
         }
       }
     },
