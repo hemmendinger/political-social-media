@@ -57,11 +57,11 @@
       },
       {
         "et_date": "2026-12-31",
-        "original": 1,
+        "original": 6,
         "quote": 0,
         "reblog": 0,
         "reply": 0,
-        "total": 1,
+        "total": 6,
         "deleted": 0
       }
     ],
@@ -79,10 +79,10 @@
       1,
       1,
       3,
-      5,
       7,
+      9,
       0,
-      4,
+      5,
       2,
       0,
       1,
@@ -93,8 +93,8 @@
     ],
     "overnight_share": {
       "overnight": 14,
-      "total": 54,
-      "share": 0.25925925925925924
+      "total": 59,
+      "share": 0.23728813559322035
     },
     "bursts": [
       {
@@ -127,35 +127,35 @@
     ],
     "link_domains": [],
     "media_mix": {
-      "no_media": 20,
-      "image_only": 28,
+      "no_media": 21,
+      "image_only": 32,
       "video_only": 6,
       "mixed": 0,
       "media_items_by_type": {
-        "image": 28,
+        "image": 32,
         "video": 6
       }
     },
     "engagement_stats": {
       "original": {
-        "n": 49,
+        "n": 54,
         "favourites": {
-          "median": 17050,
+          "median": 16567,
           "p90": 38598
         },
         "reblogs": {
-          "median": 3848,
-          "p90": 9215
+          "median": 3743,
+          "p90": 8408
         },
         "replies": {
-          "median": 1272,
-          "p90": 4756
+          "median": 1105,
+          "p90": 4170
         }
       },
       "reblog": {
         "n": 3,
         "favourites": {
-          "median": 7,
+          "median": 8,
           "p90": 9
         },
         "reblogs": {
@@ -170,16 +170,16 @@
       "quote": {
         "n": 2,
         "favourites": {
-          "median": 17005,
-          "p90": 21438
+          "median": 17133,
+          "p90": 22412
         },
         "reblogs": {
-          "median": 4337,
-          "p90": 6299
+          "median": 4364,
+          "p90": 6548
         },
         "replies": {
-          "median": 1329,
-          "p90": 1725
+          "median": 1333,
+          "p90": 1758
         }
       }
     },
