@@ -66,13 +66,13 @@
       "quote": 2235
     },
     "by_source_combination": {
-      "cnn,trumpstruth": 33049,
+      "cnn,trumpstruth": 33050,
       "cnn": 5502,
-      "trumpstruth": 835,
+      "trumpstruth": 834,
       "api,cnn,trumpstruth": 20
     },
     "deletions": 103,
-    "engagement_rows": 155490,
+    "engagement_rows": 155650,
     "months_present": [
       "2022-02",
       "2022-04",
