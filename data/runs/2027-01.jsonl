@@ -1,0 +1,3 @@
+{"deletions_found":0,"errors":0,"finished_at":"2027-01-01T06:37:37Z","new_posts":2,"notes":"other_account_skipped=1 max_trumpstruth_id=44138","ok":true,"requests":5,"run_id":"20270101T063730Z-3143","source":"trumpstruth","started_at":"2027-01-01T06:37:30Z","updated_posts":2}
+{"deletions_found":0,"errors":0,"finished_at":"2027-01-01T06:37:42Z","new_posts":0,"notes":"imported=38580","ok":true,"requests":1,"run_id":"20270101T063730Z-3143","source":"cnn","started_at":"2027-01-01T06:37:37Z","updated_posts":2}
+{"deletions_found":0,"errors":0,"finished_at":"2027-01-01T06:38:18Z","new_posts":0,"notes":"unreachable: 403","ok":true,"requests":4,"run_id":"20270101T063730Z-3143","source":"api","started_at":"2027-01-01T06:37:42Z","updated_posts":0}
