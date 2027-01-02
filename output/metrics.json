@@ -57,11 +57,11 @@
       },
       {
         "et_date": "2027-01-01",
-        "original": 3,
+        "original": 5,
         "quote": 0,
         "reblog": 0,
         "reply": 0,
-        "total": 3,
+        "total": 5,
         "deleted": 0
       }
     ],
@@ -84,17 +84,17 @@
       1,
       5,
       2,
-      1,
+      2,
       0,
-      1,
+      2,
       4,
       0,
       2
     ],
     "overnight_share": {
       "overnight": 14,
-      "total": 54,
-      "share": 0.25925925925925924
+      "total": 56,
+      "share": 0.25
     },
     "bursts": [
       {
@@ -123,7 +123,7 @@
     ],
     "link_domains": [],
     "media_mix": {
-      "no_media": 16,
+      "no_media": 18,
       "image_only": 31,
       "video_only": 7,
       "mixed": 0,
@@ -134,33 +134,33 @@
     },
     "engagement_stats": {
       "original": {
-        "n": 51,
+        "n": 53,
         "favourites": {
           "median": 18013,
-          "p90": 37273
+          "p90": 39864
         },
         "reblogs": {
           "median": 4247,
-          "p90": 8618
+          "p90": 9228
         },
         "replies": {
-          "median": 1425,
-          "p90": 4249
+          "median": 1455,
+          "p90": 4756
         }
       },
       "quote": {
         "n": 2,
         "favourites": {
           "median": 17133,
-          "p90": 23886
+          "p90": 24200
         },
         "reblogs": {
           "median": 4364,
-          "p90": 6860
+          "p90": 6919
         },
         "replies": {
           "median": 1333,
-          "p90": 1803
+          "p90": 1808
         }
       },
       "reblog": {
