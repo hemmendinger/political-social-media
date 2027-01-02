@@ -136,15 +136,15 @@
       "original": {
         "n": 53,
         "favourites": {
-          "median": 18200,
-          "p90": 41232
+          "median": 19190,
+          "p90": 42154
         },
         "reblogs": {
-          "median": 4403,
+          "median": 4442,
           "p90": 9228
         },
         "replies": {
-          "median": 1455,
+          "median": 1550,
           "p90": 4756
         }
       },
@@ -152,15 +152,15 @@
         "n": 2,
         "favourites": {
           "median": 17133,
-          "p90": 24372
+          "p90": 24537
         },
         "reblogs": {
           "median": 4364,
-          "p90": 6961
+          "p90": 6996
         },
         "replies": {
           "median": 1333,
-          "p90": 1812
+          "p90": 1816
         }
       },
       "reblog": {
